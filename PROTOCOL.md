@@ -44,3 +44,8 @@ Every configuration run, including abandoned ones, will be logged.
     - **H5:** `handling of trades involving hidden orders, to be specified`
 - **Strategies, parameters, P&L decomposition & markout horizons (Steps 7–9):** `Avellaneda and Stoikov`.
 - **Experiment & trial log:** all calibration and evaluation trials will be logged in `TRIALS.md` (ou `DEVLOG.md`).
+
+### Amendment 2 — 2026-11-29 (development file checksum)
+
+- `03272019.NASDAQ_ITCH50.gz` downloaded into `~/data/itch` (outside the repository), MD5 verified against Nasdaq checksum.
+- - **SHA-256:** `7997025b9e09dd6c2ecb0bfa48a856197e6e800711ab67367ee0f2ab724b9ba8`
