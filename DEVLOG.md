@@ -6,9 +6,13 @@
 
 
 
-g ++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+## Environment
+```text
+$ g++ --version
+g++ (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+$ clang++ --version
 Ubuntu clang version 18.1.3 (1ubuntu1)
-Target: x86_64-pc-linux-gnu
-Thread model: posix
-InstalledDir: /usr/bin
+$ cmake --version
 cmake version 3.28.3
+$ ninja --version
+1.11.1
