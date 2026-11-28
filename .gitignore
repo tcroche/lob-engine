@@ -1,6 +1,5 @@
 cmake-build-*/
 build/
 .idea/
-data/
+/data/
 *.gz
-*.bin
