@@ -16,3 +16,9 @@ $ cmake --version
 cmake version 3.28.3
 $ ninja --version
 1.11.1
+```
+## 2026-11-28 — Pre-download check
+- **Objective:** decide whether data can be downloaded.
+- **What happened:** build fixes verified (`-std=c++20`, target warnings with `-Werror`, fatal UBSan, `/data/` anchored). Noted that `PROTOCOL.md` was empty (0 byte) in initial commit `de737d2` and still contained placeholders in `b6761eb`; `clang-release` fails with `-march=native` under `-Werror` on AVX-512 CPUs.
+- **Decision:** added Amendment 1 (full roles, exclusions, selection rule, H1–H5) before any download; dropped `-march=native` from Release presets.
+- **Would do differently:** fill every field of the protocol and verify `compile_commands.json` before the first commit.
